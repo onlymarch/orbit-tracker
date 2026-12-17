@@ -596,4 +596,22 @@ $('demo').onclick=()=>{token++;geoToken++;acquisition?.abort();const obj=compile
  $('lat').value=p.lat.toFixed(5);$('lon').value=p.lon.toFixed(5);$('when').value=localInput(t-30000);$('radius').value=100;$('alt').value=500;$('span').value=600000;$('locationMsg').textContent='예제 관측점 · 당시 ISS 직하점';fileOwners=new Map([['25544','ISS']]);updateCountry();raw=[example];$('source').textContent='과거 예제 · ISS 1개 · 2024-05-06 UTC';apply()};
 $('tz').textContent=Intl.DateTimeFormat().resolvedOptions().timeZone;updateCountry();loadOwners();
 window.addEventListener('resize',draw);document.addEventListener('visibilitychange',()=>{syncLiveTimer();if(live&&!document.hidden)calculate()});draw();locate();fetchCatalog();
+</script>
+<script>
+/* 주소 이전 안내: onlymarch.github.io 에서만, MOVE_LIVE 가 true 일 때 맨 위에 띠를 보입니다.
+   이 앱은 사용자 자료를 저장하지 않습니다(브라우저의 궤도자료 캐시는 새 주소에서 다시 받음). */
+(function(){
+  var MOVE_LIVE = true;
+  var NEW = 'https://onlymarch.net/app/orbit/';
+  if (!MOVE_LIVE || location.hostname !== 'onlymarch.github.io') return;
+  var ko = /^ko/i.test(navigator.language || '');
+  var bar = document.createElement('div');
+  bar.style.cssText = 'position:relative;z-index:1000;background:#fff4dc;color:#5a3a00;border-bottom:1px solid #e9c97a;padding:8px 16px;font-size:14px;text-align:center';
+  var a = document.createElement('a');
+  a.href = NEW + location.search + location.hash;
+  a.style.cssText = 'color:inherit;font-weight:600';
+  a.textContent = ko ? '새 주소로 이동' : 'Go to the new address';
+  bar.append(document.createTextNode(ko ? '위성 궤도 관측소의 주소가 onlymarch.net/app/orbit 으로 바뀌었습니다. ' : 'Orbit Tracker has moved to onlymarch.net/app/orbit. '), a);
+  document.body.prepend(bar);
+})();
 </script></html>
