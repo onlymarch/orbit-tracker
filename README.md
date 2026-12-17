@@ -1,7 +1,7 @@
 # 위성 궤도 관측소 · Orbit Tracker
 
-**[웹앱 바로 열기](https://onlymarch.github.io/orbit-tracker/)**  
-접속 주소 `https://onlymarch.github.io/orbit-tracker/`
+**[웹앱 바로 열기](https://onlymarch.net/app/orbit/)**  
+접속 주소 `https://onlymarch.net/app/orbit/` (옛 주소 `https://onlymarch.github.io/orbit-tracker/`도 당분간 열립니다)
 
 지구상의 한 지점과 시각을 선택하면, 지정한 **지상 반경과 최대 고도**를 모두 만족하는 인공위성을 지도에서 확인할 수 있습니다. 위성 하나를 선택해 이동 방향, 지상속도, 한 바퀴의 지상 경로를 살펴볼 수 있습니다. 데스크톱과 모바일 브라우저에서 설치 없이 실행됩니다.
 

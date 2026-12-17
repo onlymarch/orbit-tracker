@@ -601,7 +601,7 @@ window.addEventListener('resize',draw);document.addEventListener('visibilitychan
 /* 주소 이전 안내: onlymarch.github.io 에서만, MOVE_LIVE 가 true 일 때 맨 위에 띠를 보입니다.
    이 앱은 사용자 자료를 저장하지 않습니다(브라우저의 궤도자료 캐시는 새 주소에서 다시 받음). */
 (function(){
-  var MOVE_LIVE = false;
+  var MOVE_LIVE = true;
   var NEW = 'https://onlymarch.net/app/orbit/';
   if (!MOVE_LIVE || location.hostname !== 'onlymarch.github.io') return;
   var ko = /^ko/i.test(navigator.language || '');
